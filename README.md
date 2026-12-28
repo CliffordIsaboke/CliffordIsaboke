@@ -16,9 +16,9 @@ using **Terraform (IaC)**, **Docker**, and **CI/CD pipelines**.
 I have owned **production systems end-to-end**, including deployments, monitoring,
 incident response, and cost optimization.
 
-Location: Kenya  
-Open to **fully remote roles (US & EU time zones)**  
-Contact: **isabokecliff@gmail.com**
+- Location: Kenya  
+- Open to **fully remote roles (US & EU time zones)**  
+- Contact: **isabokecliff@gmail.com**
 
 ---
 
